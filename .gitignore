@@ -1,0 +1,9 @@
+*.dll
+*.exe
+*.pdb
+*.user
+bin/
+obj/
+.vs/
+*.cfg
+BepInEx/
